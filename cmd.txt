@@ -1,0 +1,8 @@
+# Gera relatorio_encoding.html e relatorio_encoding.json no diretório atual
+python check_cpp_encoding.py "C:\caminho\do\projeto"
+
+# Especificando caminhos customizados de saída e profundidade de histórico Git
+python check_cpp_encoding.py "C:\caminho\do\projeto" --html out\audit.html --json out\audit.json --max-commits 150
+
+# Caso queira incluir também outros arquivos de texto fora da lista padrão de C++/VS 2005
+python check_cpp_encoding.py "C:\caminho\do\projeto" --all-text
